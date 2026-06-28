@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    body{
+        background-color: rgb(0, 0, 0);
+    }
+    .btn1{
+        width: 100px;
+        height: 50px;
+        background-color: green;
+        border-radius: 10px;
+        border-color: greenyellow;
+        margin-left: 650px;
+    }
+    .btn2{
+        width: 100px;
+        height: 50px;
+        background-color: red;
+        border-radius: 10px;
+        border-color: redyellow;
+       
+    }
+
+    .img{
+        width: 300px;
+        height: 300px;
+        margin-left: 600px;
+        margin-top: 100px;
+    }
+   </style>
+
+</head>
+<body>
+    <img class="img"  id="bulbImage" src="off.jpeg" alt="Bulb">
+    <div>
+        <button class="btn1" onclick="on()">On</button>
+        <button class="btn2" onclick="off()">off</button>
+    </div>
+    
+    <script>
+        function on() {
+            document.getElementById("bulbImage").src = "on.jpeg";
+        }
+
+        function off() {
+            document.getElementById("bulbImage").src = "off.jpeg";
+        }
+    </script>
+</body>
+</html>
